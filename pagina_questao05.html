@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Questão 05</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/scripts_questao05.js" defer></script>
+</head>
+<body>
+    <div id="geral">
+        <h3>Pesquisa com Habitantes de uma Região</h3>
+
+        <form id="formulario">
+            <label for="idade">Informe a idade:</label>
+            <input type="number" name="idade" id="idade" required>
+
+            <br><br>
+
+            <label for="sexo">Informe o sexo (M/F):</label>
+            <input type="text" name="sexo" id="sexo" maxlength="1" placeholder="M ou F" required>
+
+            <br><br>
+
+            <label for="renda">Informe a renda (salário):</label>
+            <input type="number" name="renda" id="renda" step="0.01" required>
+
+            <br><br>
+
+            <button type="submit">Enviar Dados</button>
+            <button type="reset">Limpar</button>
+        </form>
+
+        <div id="resultado"></div>
+    </div>
+</body>
+</html>
