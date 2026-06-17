@@ -1,4 +1,4 @@
-/// PEGANDO ELEMENTOS DO DOM
+//PEGAR ELEMENTOS DO DOM
 const inpuIdade = document.querySelector('#idade')
 const inputPeso = document.querySelector('#peso')
 const btnVerifica = document.querySelector('#btn-verifica')
@@ -9,8 +9,8 @@ let contPode = 0
 let contNaoPode = 0
 
 btnVerifica.addEventListener('click', (evt) => {
-    let idade = number(inpuIdade.value)
-    let peso = number(inputPeso.value)
+    let idade = Number(inpuIdade.value)
+    let peso = Number(inputPeso.value)
 
     if ((idade >= 18) && (idade <= 60) && (peso > 50)) {
         contPode++
@@ -20,11 +20,11 @@ btnVerifica.addEventListener('click', (evt) => {
 
     cont12++
 
-    if (cont12 == 3) {
+    if (cont12 == 12) {
         inpuIdade.setAttribute('disabled', 'disabled')
         inputPeso.setAttribute('disabled', 'disabled')
 
-        divResultado.innerHTML = `Pessoas que podem doar ${contPode} <br> Pessoas que não podem doar ${contNaoPode} `
+        divResultado.innerHTML = `TOTAL DE PESSOA QUE PODEM DOAR ${contPode} <br> TOTAL DE PESSOA QUE NÃO PODEM DOAR ${contNaoPode} `
     }
 
     inpuIdade.value = ''
